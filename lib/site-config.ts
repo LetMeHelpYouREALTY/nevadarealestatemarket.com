@@ -60,6 +60,8 @@ export const officeInfo = {
   phone: "(702) 500-1955",
   phoneTel: "tel:+17025001955",
   googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Henderson%2C+NV",
+  /** 15-minute call on Calendly; replaces the old office Directions buttons. */
+  bookCallUrl: "https://calendly.com/drjanduffy/15min?utm_source=nevadarealestatemarket&utm_medium=website&utm_campaign=book-a-call",
   googleMapsEmbed:
     "https://maps.google.com/maps?q=Henderson%2C+NV&t=&z=11&ie=UTF8&iwloc=&output=embed",
   googleReviewsUrl:

@@ -1,6 +1,6 @@
-import { MapPin, Navigation, Phone, Star } from "lucide-react";
+import { CalendarDays, MapPin, Navigation, Phone, Star } from "lucide-react";
 import type { MapLocation } from "@/lib/map-locations";
-import { agentInfo } from "@/lib/site-config";
+import { agentInfo, officeInfo } from "@/lib/site-config";
 
 type GoogleMapEmbedProps = {
   location: MapLocation;
@@ -45,15 +45,27 @@ export function GoogleMapEmbed({
             <Phone className="h-4 w-4" />
             Call {agentInfo.phone}
           </a>
-          <a
-            href={location.directionsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-medium transition-colors"
-          >
-            <Navigation className="h-4 w-4" />
-            Get Directions
-          </a>
+          {location.slug === "office" ? (
+            <a
+              href={officeInfo.bookCallUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-medium transition-colors"
+            >
+              <CalendarDays className="h-4 w-4" />
+              Book a call
+            </a>
+          ) : (
+            <a
+              href={location.directionsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-medium transition-colors"
+            >
+              <Navigation className="h-4 w-4" />
+              Get Directions
+            </a>
+          )}
           <a
             href={location.searchUrl}
             target="_blank"

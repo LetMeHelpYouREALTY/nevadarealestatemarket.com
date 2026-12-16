@@ -202,12 +202,12 @@ export function NevadaMarketLayout({
                   Free Home Valuation
                 </Link>
                 <a
-                  href={officeInfo.googleMapsUrl}
+                  href={officeInfo.bookCallUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-center rounded-lg border border-slate-300 px-6 py-3 font-semibold text-slate-700 hover:bg-white transition"
                 >
-                  Get Directions
+                  Book a call
                 </a>
               </div>
             </div>

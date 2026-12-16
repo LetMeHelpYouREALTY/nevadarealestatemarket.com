@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Navigation, Star, MapPin, Clock } from "lucide-react";
+import { Phone, CalendarDays, Star, MapPin, Clock } from "lucide-react";
 import { agentInfo, officeInfo, businessHours } from "@/lib/site-config";
 
 type GbpEngageBarProps = {
@@ -68,13 +68,13 @@ export function GbpEngageBar({
               Call {agentInfo.phone}
             </a>
             <a
-              href={officeInfo.googleMapsUrl}
+              href={officeInfo.bookCallUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={`inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold no-underline hover:no-underline transition-colors ${btnGhost}`}
             >
-              <Navigation className="h-4 w-4" aria-hidden />
-              Directions
+              <CalendarDays className="h-4 w-4" aria-hidden />
+              Book a call
             </a>
             <a
               href={officeInfo.googleReviewsUrl}
