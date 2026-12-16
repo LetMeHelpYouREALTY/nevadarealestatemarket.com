@@ -61,8 +61,7 @@ export default function HtmlSiteMapPage() {
           >
             /sitemap.xml
           </a>
-          . Office: {officeInfo.address.street}, {officeInfo.address.city},{" "}
-          {officeInfo.address.state} {officeInfo.address.zip}. Call{" "}
+          . Based in {officeInfo.address.full}. Call{" "}
           <a href={agentInfo.phoneTel} className="text-blue-700 font-medium">
             {agentInfo.phone}
           </a>

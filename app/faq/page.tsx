@@ -149,7 +149,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-1955 or email homes@heyberkshire.com. Office located at 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Open daily 6 AM – 9 PM.",
+        a: "Call or text (702) 500-1955 or email homes@heyberkshire.com. Based in Henderson, NV. Open daily 6 AM – 9 PM.",
       },
       {
         q: "What areas does Dr. Jan cover?",

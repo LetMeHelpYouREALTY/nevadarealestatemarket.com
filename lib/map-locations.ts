@@ -52,15 +52,14 @@ function buildSearchUrl(query: string): string {
 const officeLocation: MapLocation = {
   slug: "office",
   name: "Dr. Jan Duffy Office",
-  headline: "Visit Our Henderson Office",
+  headline: "Henderson, NV",
   description:
     "Berkshire Hathaway HomeServices Nevada Properties — Henderson MacDonald Highlands Real Estate. Meet Dr. Jan Duffy for market consultations, private showings, and buyer/seller strategy sessions.",
-  metaTitle: "Directions to Dr. Jan Duffy | Henderson NV Real Estate Office",
+  metaTitle: "Dr. Jan Duffy | Henderson NV Real Estate",
   metaDescription:
-    "Get directions to Dr. Jan Duffy's Henderson office at 3185 St Rose Pkwy, Suite 101. Open daily 6 AM–9 PM. Call (702) 500-1955.",
-  address: officeInfo.address,
+    "Dr. Jan Duffy serves Henderson, NV and the Las Vegas Valley. Open daily 6 AM–9 PM. Call (702) 500-1955.",
   coordinates: officeInfo.coordinates,
-  zoom: 15,
+  zoom: 11,
   mapQuery: officeInfo.address.full,
   embedUrl: officeInfo.googleMapsEmbed,
   directionsUrl: officeInfo.googleMapsUrl,
@@ -71,7 +70,7 @@ const officeLocation: MapLocation = {
   faqs: [
     {
       question: "Where is Dr. Jan Duffy's real estate office?",
-      answer: `The office is at ${officeInfo.address.full}. Hours are ${businessHours.display}. Call ${agentInfo.phone} before visiting.`,
+      answer: `Dr. Jan Duffy is based in ${officeInfo.address.full}. Hours are ${businessHours.display}. Call ${agentInfo.phone} before visiting.`,
     },
     {
       question: "Is parking available at the Henderson office?",

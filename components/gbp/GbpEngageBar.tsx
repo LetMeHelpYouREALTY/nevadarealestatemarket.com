@@ -51,8 +51,7 @@ export function GbpEngageBar({
             <p className={`mt-1 flex items-start gap-2 text-sm ${muted}`}>
               <MapPin className="h-4 w-4 mt-0.5 shrink-0" aria-hidden />
               <span>
-                {officeInfo.address.street}, {officeInfo.address.city},{" "}
-                {officeInfo.address.state} {officeInfo.address.zip}
+                {officeInfo.address.full}
               </span>
             </p>
             <p className={`mt-1 flex items-center gap-2 text-sm ${muted}`}>

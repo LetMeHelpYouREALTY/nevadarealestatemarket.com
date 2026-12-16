@@ -44,7 +44,7 @@ export default function MapsIndexPage() {
           {
             question: "Where does Dr. Jan Duffy serve in Nevada?",
             answer:
-              "Dr. Jan Duffy serves Clark County including Las Vegas, Henderson, Summerlin, North Las Vegas, and surrounding communities. Office: 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052.",
+              "Dr. Jan Duffy serves Clark County including Las Vegas, Henderson, Summerlin, North Las Vegas, and surrounding communities. Based in Henderson, NV.",
           },
         ]}
       />
@@ -66,10 +66,10 @@ export default function MapsIndexPage() {
               <Navigation className="h-10 w-10 text-blue-600" />
               <div>
                 <h2 className="text-xl font-bold text-slate-900 group-hover:text-blue-700">
-                  Office Directions & Map
+                  Henderson Map
                 </h2>
                 <p className="text-slate-600 text-sm">
-                  3185 St Rose Pkwy, Suite 101, Henderson, NV 89052
+                  Henderson, NV service area
                 </p>
               </div>
             </div>

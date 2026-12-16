@@ -42,23 +42,26 @@ export const agentInfo = {
 
 export const officeInfo = {
   name: gbpOfficeName,
+  /**
+   * City only. Dr. Jan's rule (Dec 16, 2026): no two sites show the same office
+   * address; the site on that address's Google Business Profile keeps it.
+   * 3185 St Rose Pkwy belongs to macdonaldhighlandshomes.com.
+   */
   address: {
-    street: "3185 St Rose Pkwy, Suite 101",
     city: "Henderson",
     state: "NV",
-    zip: "89052",
-    full: "3185 St Rose Pkwy, Suite 101, Henderson, NV 89052",
+    full: "Henderson, NV",
   },
+  /** Henderson city center, for the service-area map only. */
   coordinates: {
-    lat: 36.0017,
-    lng: -115.117,
+    lat: 36.0395,
+    lng: -114.9817,
   },
   phone: "(702) 500-1955",
   phoneTel: "tel:+17025001955",
-  googleMapsUrl:
-    "https://www.google.com/maps/dir//3185+St+Rose+Pkwy+Suite+101,+Henderson,+NV+89052",
+  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Henderson%2C+NV",
   googleMapsEmbed:
-    "https://maps.google.com/maps?q=3185+St+Rose+Pkwy+Suite+101,+Henderson,+NV+89052&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "https://maps.google.com/maps?q=Henderson%2C+NV&t=&z=11&ie=UTF8&iwloc=&output=embed",
   googleReviewsUrl:
     "https://www.google.com/maps/search/?api=1&query=Henderson+MacDonald+Highlands+Real+Estate+Dr+Jan+Duffy",
 };

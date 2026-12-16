@@ -106,13 +106,9 @@ export default function GoogleBusinessPage() {
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium">
-                          {businessInfo.address.streetAddress}
-                        </p>
                         <p>
                           {businessInfo.address.addressLocality},{" "}
-                          {businessInfo.address.addressRegion}{" "}
-                          {businessInfo.address.postalCode}
+                          {businessInfo.address.addressRegion}
                         </p>
                       </div>
                     </div>
@@ -200,8 +196,8 @@ export default function GoogleBusinessPage() {
             </h2>
             <HeadingPhoto heading="Directions to the Henderson office" />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
-              Pin {officeInfo.name} on Google Maps. Address matches GBP:{" "}
-              {officeInfo.address.full}.
+              Dr. Jan Duffy serves {officeInfo.address.full} and the rest of the
+              Las Vegas Valley.
             </p>
             <GoogleMapEmbed location={getOfficeLocation()} height={380} />
           </section>
@@ -431,10 +427,8 @@ export default function GoogleBusinessPage() {
                 </Link>
               </div>
               <p className="text-slate-400 text-sm mt-6">
-                {businessInfo.address.streetAddress},{" "}
                 {businessInfo.address.addressLocality},{" "}
-                {businessInfo.address.addressRegion}{" "}
-                {businessInfo.address.postalCode}
+                {businessInfo.address.addressRegion}
               </p>
             </div>
           </section>

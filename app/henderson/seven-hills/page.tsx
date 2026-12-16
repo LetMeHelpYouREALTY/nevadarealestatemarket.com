@@ -100,7 +100,7 @@ export default function SevenHillsPage() {
           heading: "Location and daily convenience",
           body: [
             "St. Rose Parkway retail and dining are a short drive. Henderson Executive Airport is nearby for private aviation. The Strip is roughly a 20-minute drive depending on traffic — close enough for evenings out without living on the tourist corridor.",
-            "Office for showings: Berkshire Hathaway HomeServices Nevada Properties, 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052.",
+            "Showings by appointment with Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC.",
           ],
         },
         {

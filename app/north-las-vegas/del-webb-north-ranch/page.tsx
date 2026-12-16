@@ -102,7 +102,7 @@ export default function DelWebbNorthRanchPage() {
           heading: "Work with a local 55+ specialist",
           body: [
             "Dr. Jan Duffy helps you compare HOA dues, remaining new-construction phases, resale alternatives, and trade-offs versus Sun City Aliante, Sun City Summerlin, and Heritage at Stonebridge.",
-            "Office: Berkshire Hathaway HomeServices Nevada Properties, 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Call " +
+            "Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC. Call " +
               agentInfo.phone +
               ".",
           ],

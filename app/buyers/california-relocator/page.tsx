@@ -94,10 +94,8 @@ const realEstateAgentSchema = {
   url: "https://www.nevadarealestatemarket.com/buyers/california-relocator",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "3185 St Rose Pkwy, Suite 101",
     addressLocality: "Henderson",
     addressRegion: "NV",
-    postalCode: "89052",
   },
   areaServed: ["Las Vegas", "Henderson", "Summerlin", "North Las Vegas"],
   priceRange: "$350,000 - $10,000,000+",

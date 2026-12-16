@@ -116,16 +116,9 @@ export function generateRealEstateAgentSchema() {
     foundingDate: siteConfig.foundingDate,
     address: {
       "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
       addressLocality: officeInfo.address.city,
       addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
       addressCountry: "US",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: officeInfo.coordinates.lat,
-      longitude: officeInfo.coordinates.lng,
     },
     areaServed: [
       {
@@ -188,7 +181,6 @@ export function generateRealEstateAgentSchema() {
       areaServed: "US",
       availableLanguage: ["English"],
     },
-    hasMap: officeInfo.googleMapsUrl,
     employee: { "@id": PERSON_ID },
     knowsAbout: [
       "Henderson luxury real estate",
@@ -718,11 +710,6 @@ export function generateDatasetSchema(dataset: {
     spatialCoverage: {
       "@type": "Place",
       name: "Clark County, Nevada",
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: officeInfo.coordinates.lat,
-        longitude: officeInfo.coordinates.lng,
-      },
     },
     variableMeasured: dataset.variables.map((v) => ({
       "@type": "PropertyValue",

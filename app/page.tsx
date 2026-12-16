@@ -238,8 +238,8 @@ export default function Home() {
             </h2>
             <HeadingPhoto heading="Visit the Henderson office" />
             <p className="text-slate-600 mb-6 max-w-3xl">
-              {officeInfo.name} — {officeInfo.address.full}. Open daily 6:00 AM
-              – 9:00 PM. Pin this office on Google Maps, then call{" "}
+              {agentInfo.brokerage}, {officeInfo.address.full}. Open daily 6:00 AM
+              – 9:00 PM. Call{" "}
               {agentInfo.phone} for a showing or market consult.
             </p>
             <GoogleMapEmbed location={getOfficeLocation()} height={360} />
@@ -292,9 +292,7 @@ export default function Home() {
               </div>
               <p className="mt-6 text-blue-100/90 text-sm">
                 Dr. Jan Duffy | License {agentInfo.license} |{" "}
-                {agentInfo.brokerage} · {officeInfo.address.street},{" "}
-                {officeInfo.address.city}, {officeInfo.address.state}{" "}
-                {officeInfo.address.zip}
+                {agentInfo.brokerage}
               </p>
             </div>
           </div>

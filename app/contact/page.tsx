@@ -31,7 +31,7 @@ import { getOfficeLocation } from "@/lib/map-locations";
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact Dr. Jan Duffy | Nevada Real Estate Market | (702) 500-1955",
   description:
-    "Contact Dr. Jan Duffy for Nevada real estate market guidance. Office: 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Call (702) 500-1955. Open daily 6 AM – 9 PM.",
+    "Contact Dr. Jan Duffy for Nevada real estate market guidance. Based in Henderson, NV. Call (702) 500-1955. Open daily 6 AM – 9 PM.",
   path: "/contact",
   keywords: [
     "contact Dr Jan Duffy Henderson",
@@ -54,10 +54,8 @@ const contactSchema = {
     url: siteConfig.url,
     address: {
       "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
       addressLocality: officeInfo.address.city,
       addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
       addressCountry: "US",
     },
     openingHoursSpecification: [
@@ -76,7 +74,6 @@ const contactSchema = {
         closes: businessHours.closes,
       },
     ],
-    hasMap: officeInfo.googleMapsUrl,
   },
 };
 
@@ -174,12 +171,9 @@ export default function ContactPage() {
                       Office Address
                     </h3>
                     <address className="not-italic text-slate-700">
-                      {officeInfo.name}
+                      {agentInfo.brokerage}
                       <br />
-                      {officeInfo.address.street}
-                      <br />
-                      {officeInfo.address.city}, {officeInfo.address.state}{" "}
-                      {officeInfo.address.zip}
+                      Nevada License {agentInfo.license}
                     </address>
                   </div>
                 </div>

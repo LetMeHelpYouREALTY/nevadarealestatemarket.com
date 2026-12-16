@@ -509,8 +509,8 @@ export default function RelocationPage() {
                   a: "Las Vegas has diversified beyond gaming and hospitality. Major growth sectors include healthcare (Intermountain Health, UMC), technology (Switch, various startups), sports (Raiders, Golden Knights, Aces), logistics (Amazon), and professional services. The economy is growing faster than the national average.",
                 },
                 {
-                  q: "Where is the Henderson office and when is it open?",
-                  a: "3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Open daily 6:00 AM – 9:00 PM to match the Google Business Profile. Call (702) 500-1955 for directions or a consult.",
+                  q: "Where is Dr. Jan based and when can I reach her?",
+                  a: "Henderson, NV, with Berkshire Hathaway HomeServices Nevada Properties. Open daily 6:00 AM – 9:00 PM. Call (702) 500-1955 for a consult.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

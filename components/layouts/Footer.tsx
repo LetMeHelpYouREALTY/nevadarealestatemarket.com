@@ -310,10 +310,9 @@ export default function Footer() {
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 text-blue-400 flex-shrink-0 mt-0.5" />
                 <span className="text-slate-300 text-sm">
-                  {officeInfo.address.street}
+                  {agentInfo.brokerage}
                   <br />
-                  {officeInfo.address.city}, {officeInfo.address.state}{" "}
-                  {officeInfo.address.zip}
+                  Nevada License {agentInfo.license}
                 </span>
               </li>
               <li className="flex items-center">

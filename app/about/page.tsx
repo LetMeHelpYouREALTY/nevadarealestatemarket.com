@@ -30,7 +30,7 @@ import { buildPageMetadata } from "@/lib/seo/metadata";
 export const metadata: Metadata = buildPageMetadata({
   title: "About Dr. Jan Duffy | Nevada Real Estate Market | BHHS Nevada",
   description:
-    "Meet Dr. Jan Duffy, REALTOR® (S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. Henderson office at 3185 St Rose Pkwy. Nevada market specialist. Call (702) 500-1955.",
+    "Meet Dr. Jan Duffy, REALTOR® (S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. Based in Henderson, NV. Nevada market specialist. Call (702) 500-1955.",
   path: "/about",
   keywords: [
     "Dr. Jan Duffy",
@@ -57,10 +57,8 @@ const personSchema = {
   url: `${siteConfig.url}/about`,
   address: {
     "@type": "PostalAddress",
-    streetAddress: officeInfo.address.street,
     addressLocality: officeInfo.address.city,
     addressRegion: officeInfo.address.state,
-    postalCode: officeInfo.address.zip,
     addressCountry: "US",
   },
   worksFor: {
@@ -68,10 +66,8 @@ const personSchema = {
     name: agentInfo.brokerage,
     address: {
       "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
       addressLocality: officeInfo.address.city,
       addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
     },
   },
   hasCredential: {
@@ -231,10 +227,9 @@ export default function AboutPage() {
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
                       <address className="not-italic">
-                        {officeInfo.address.street}
+                        {agentInfo.brokerage}
                         <br />
-                        {officeInfo.address.city}, {officeInfo.address.state}{" "}
-                        {officeInfo.address.zip}
+                        Nevada License {agentInfo.license}
                       </address>
                     </div>
                     <div className="flex items-center text-slate-700">

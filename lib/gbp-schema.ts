@@ -16,10 +16,8 @@ export const businessInfo = {
   name: officeInfo.name,
   alternateName: siteConfig.name,
   address: {
-    streetAddress: officeInfo.address.street,
     addressLocality: officeInfo.address.city,
     addressRegion: officeInfo.address.state,
-    postalCode: officeInfo.address.zip,
     addressCountry: "US",
   },
   phone: {
@@ -35,11 +33,6 @@ export const businessInfo = {
   foundingDate: siteConfig.foundingDate,
 
   hours: businessHours,
-
-  geo: {
-    latitude: officeInfo.coordinates.lat,
-    longitude: officeInfo.coordinates.lng,
-  },
 
   serviceAreas: hendersonServiceAreas,
   categories: businessCategories,
@@ -102,7 +95,7 @@ Specialized services include buyer and seller representation, luxury home sales,
 
   whereWeServe: `Dr. Jan serves Henderson and surrounding Southern Nevada communities including Lake Las Vegas, MacDonald Ranch, Green Valley Ranch, Seven Hills, Anthem, Calico Ridge, Mission Hills, Whitney Ranch, Black Mountain, Gibson Springs, Paradise Hills, River Mountain, Foothills, Silverado Ranch, McCullough Hills, Green Valley North, and Midway.
 
-Office located at 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Open daily 6:00 AM – 9:00 PM. Call (702) 500-1955 or visit nevadarealestatemarket.com to start your Henderson luxury real estate journey.`,
+Based in Henderson, NV. Open daily 6:00 AM – 9:00 PM. Call (702) 500-1955 or visit nevadarealestatemarket.com to start your Henderson luxury real estate journey.`,
 };
 
 export const gbpFAQs = [
@@ -124,7 +117,7 @@ export const gbpFAQs = [
   {
     question: "What are Dr. Jan Duffy's office hours in Henderson?",
     answer:
-      "Dr. Jan Duffy is available daily from 6:00 AM to 9:00 PM, seven days a week. The office is located at 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Online appointments are also available.",
+      "Dr. Jan Duffy is available daily from 6:00 AM to 9:00 PM, seven days a week. She is based in Henderson, NV. Online appointments are also available.",
   },
   {
     question: "What is the average home price in Henderson in 2026?",
@@ -140,7 +133,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 3185 St Rose Pkwy, Suite 101, Henderson, NV 89052. Open daily 6 AM – 9 PM. Online appointments also available.",
+      "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Meetings by appointment in Henderson, NV. Open daily 6 AM – 9 PM. Online appointments also available.",
   },
   {
     question: "What makes Henderson MacDonald Highlands Real Estate different?",
@@ -177,12 +170,6 @@ export function generateLocalBusinessSchema() {
       "@type": "PostalAddress",
       ...businessInfo.address,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: businessInfo.geo.latitude,
-      longitude: businessInfo.geo.longitude,
-    },
-    hasMap: officeInfo.googleMapsUrl,
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

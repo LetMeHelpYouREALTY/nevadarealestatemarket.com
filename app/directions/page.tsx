@@ -13,7 +13,6 @@ export const metadata: Metadata = buildPageMetadata({
     "Dr Jan Duffy office directions",
     "Henderson real estate office",
     "Berkshire Hathaway Henderson NV",
-    "3185 St Rose Pkwy directions",
   ],
 });
 
