@@ -136,7 +136,7 @@ export const gbpFAQs = [
       "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Meetings by appointment in Henderson, NV. Open daily 6 AM – 9 PM. Online appointments also available.",
   },
   {
-    question: "What makes Henderson MacDonald Highlands Real Estate different?",
+    question: "What makes Dr. Jan Duffy different?",
     answer:
       "Backed by Berkshire Hathaway HomeServices and Warren Buffett's legacy of trust, Dr. Jan Duffy combines Henderson luxury market expertise with world-class marketing resources. The business is women-owned, veteran-owned, LGBTQ+ friendly, and wheelchair accessible.",
   },

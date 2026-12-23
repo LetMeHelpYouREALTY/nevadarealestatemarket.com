@@ -25,7 +25,7 @@ type MapSeoPageProps = {
 
 function buildPlaceSchema(location: MapLocation) {
   const basePath =
-    location.slug === "office" ? "/directions" : `/maps/${location.slug}`;
+    location.slug === "office" ? "/contact" : `/maps/${location.slug}`;
 
   return {
     "@context": "https://schema.org",
@@ -63,7 +63,7 @@ function buildPlaceSchema(location: MapLocation) {
 
 export function MapSeoPage({ location, breadcrumbs }: MapSeoPageProps) {
   const path =
-    location.slug === "office" ? "/directions" : `/maps/${location.slug}`;
+    location.slug === "office" ? "/contact" : `/maps/${location.slug}`;
   const hero = getHeroImageByKey(location.heroKey);
 
   const placeSchema = buildPlaceSchema(location);

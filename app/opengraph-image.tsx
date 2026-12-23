@@ -7,7 +7,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 /**
- * Default Open Graph card with GBP-matching NAP.
+ * Default Open Graph card.
  * Satori (next/og) requires display:flex on every multi-child container.
  */
 export default function OpenGraphImage() {
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
             maxWidth: 980,
           }}
         >
-          Henderson MacDonald Highlands Real Estate
+          Las Vegas Valley Homes and Market Data
         </div>
         <div
           style={{

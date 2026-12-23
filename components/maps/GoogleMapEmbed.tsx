@@ -1,4 +1,4 @@
-import { CalendarDays, MapPin, Navigation, Phone, Star } from "lucide-react";
+import { CalendarDays, MapPin, Navigation, Phone } from "lucide-react";
 import type { MapLocation } from "@/lib/map-locations";
 import { agentInfo, officeInfo } from "@/lib/site-config";
 
@@ -9,7 +9,7 @@ type GoogleMapEmbedProps = {
 };
 
 /**
- * Lazy-loaded Google Maps embed with directions and reviews CTAs (GBP-aligned).
+ * Lazy-loaded Google Maps embed with call and map actions.
  */
 export function GoogleMapEmbed({
   location,
@@ -75,17 +75,6 @@ export function GoogleMapEmbed({
             <MapPin className="h-4 w-4" />
             Open in Google Maps
           </a>
-          {location.slug === "office" && (
-            <a
-              href={location.searchUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center gap-2 border border-slate-300 text-slate-700 hover:bg-slate-50 px-4 py-3 rounded-lg font-medium transition-colors"
-            >
-              <Star className="h-4 w-4 text-yellow-500" />
-              Google Reviews
-            </a>
-          )}
         </div>
       )}
     </div>

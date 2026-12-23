@@ -54,7 +54,7 @@ const officeLocation: MapLocation = {
   name: "Dr. Jan Duffy Office",
   headline: "Henderson, NV",
   description:
-    "Berkshire Hathaway HomeServices Nevada Properties — Henderson MacDonald Highlands Real Estate. Meet Dr. Jan Duffy for market consultations, private showings, and buyer/seller strategy sessions.",
+    "Berkshire Hathaway HomeServices Nevada Properties. Meet Dr. Jan Duffy for market consultations, private showings, and buyer/seller strategy sessions.",
   metaTitle: "Dr. Jan Duffy | Henderson NV Real Estate",
   metaDescription:
     "Dr. Jan Duffy serves Henderson, NV and the Las Vegas Valley. Open daily 6 AM–9 PM. Call (702) 500-1955.",
@@ -63,19 +63,14 @@ const officeLocation: MapLocation = {
   mapQuery: officeInfo.address.full,
   embedUrl: officeInfo.googleMapsEmbed,
   directionsUrl: officeInfo.googleMapsUrl,
-  searchUrl: officeInfo.googleReviewsUrl,
+  searchUrl: officeInfo.googleMapsUrl,
   heroKey: "henderson",
   neighborhoods: ["MacDonald Ranch", "Green Valley", "Anthem", "Seven Hills"],
   relatedPath: "/henderson",
   faqs: [
     {
       question: "Where is Dr. Jan Duffy's real estate office?",
-      answer: `Dr. Jan Duffy is based in ${officeInfo.address.full}. Hours are ${businessHours.display}. Call ${agentInfo.phone} before visiting.`,
-    },
-    {
-      question: "Is parking available at the Henderson office?",
-      answer:
-        "Yes — on-site parking, free parking lot, and free street parking are available per our Google Business Profile listing.",
+      answer: `Dr. Jan Duffy is based in ${officeInfo.address.full}. Hours are ${businessHours.display}. Call or text ${agentInfo.phone} to set a time to meet.`,
     },
   ],
 };

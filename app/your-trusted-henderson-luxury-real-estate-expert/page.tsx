@@ -82,7 +82,6 @@ export default function HendersonLuxuryExpertPage() {
         { href: "/about", label: "Full about page" },
         { href: "/henderson", label: "Henderson homes for sale" },
         { href: "/luxury-homes", label: "Luxury homes" },
-        { href: "/google-business", label: "Google Business Profile" },
         { href: "/contact", label: "Contact & scheduling" },
       ]}
     />

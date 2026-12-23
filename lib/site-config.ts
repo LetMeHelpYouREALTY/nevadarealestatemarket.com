@@ -1,9 +1,11 @@
 // Site Configuration - nevadarealestatemarket.com
-// Site brand matches domain (SEO). GBP office name is separate — see gbpOfficeName.
+// Site brand matches domain (SEO).
 
-/** Must match Google Business Profile legal name exactly (NAP). */
-export const gbpOfficeName =
-  "Henderson MacDonald Highlands Real Estate | Homes by Dr. Jan Duffy";
+/**
+ * Business name shown on this site. This site has no Google Business Profile of
+ * its own, so it uses its own brand name (not another site's profile name).
+ */
+export const gbpOfficeName = "Nevada Real Estate Market";
 
 export const siteConfig = {
   name: "Nevada Real Estate Market",
@@ -64,11 +66,9 @@ export const officeInfo = {
   bookCallUrl: "https://calendly.com/drjanduffy/15min?utm_source=nevadarealestatemarket&utm_medium=website&utm_campaign=book-a-call",
   googleMapsEmbed:
     "https://maps.google.com/maps?q=Henderson%2C+NV&t=&z=11&ie=UTF8&iwloc=&output=embed",
-  googleReviewsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Henderson+MacDonald+Highlands+Real+Estate+Dr+Jan+Duffy",
 };
 
-/** Business hours — matches GBP: 6:00 AM–9:00 PM daily */
+/** Business hours: 6:00 AM–9:00 PM daily */
 export const businessHours = {
   monday: "06:00-21:00",
   tuesday: "06:00-21:00",

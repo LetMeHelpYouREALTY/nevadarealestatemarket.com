@@ -14,14 +14,13 @@ import { MapPin, Navigation, ArrowRight } from "lucide-react";
 export const metadata: Metadata = buildPageMetadata({
   title: "Nevada Real Estate Maps | Las Vegas Valley Neighborhood Guides",
   description:
-    "Interactive Google Maps for Las Vegas, Henderson, Summerlin, North Las Vegas, and Clark County real estate. Directions to Dr. Jan Duffy's office. (702) 500-1955.",
+    "Interactive Google Maps for Las Vegas, Henderson, Summerlin, North Las Vegas, and Clark County real estate. Call Dr. Jan Duffy at (702) 500-1955.",
   path: "/maps",
   keywords: [
     "Las Vegas real estate map",
     "Henderson homes map",
     "Summerlin map",
     "Clark County housing map",
-    "Dr Jan Duffy office directions",
   ],
 });
 
@@ -37,7 +36,7 @@ export default function MapsIndexPage() {
     <>
       <PageSeo
         name="Nevada Real Estate Maps"
-        description="Interactive maps for Las Vegas Valley real estate markets and office directions."
+        description="Interactive maps for Las Vegas Valley real estate markets."
         path="/maps"
         breadcrumbs={breadcrumbs}
         faqs={[
@@ -53,13 +52,13 @@ export default function MapsIndexPage() {
         hero={getHeroImageByKey("maps")}
         badge="Local SEO Maps"
         title="Nevada Real Estate Maps"
-        subtitle="Interactive Google Maps for every major Las Vegas Valley market — plus directions to our Henderson office."
+        subtitle="Interactive Google Maps for every major Las Vegas Valley market."
         className="pt-24"
       />
       <main className="pb-16">
         <div className="container mx-auto px-4 max-w-6xl">
           <Link
-            href="/directions"
+            href="/maps/henderson"
             className="mb-10 flex items-center justify-between rounded-xl border-2 border-blue-200 bg-blue-50 p-6 hover:border-blue-400 transition group"
           >
             <div className="flex items-center gap-4">
@@ -77,7 +76,7 @@ export default function MapsIndexPage() {
           </Link>
 
           <div className="mb-12">
-            <HeadingPhoto heading="Office Directions & Map" />
+            <HeadingPhoto heading="Henderson Service Area Map" />
             <GoogleMapEmbed location={getOfficeLocation()} height={360} />
           </div>
 

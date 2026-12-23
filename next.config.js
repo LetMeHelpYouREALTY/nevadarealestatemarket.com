@@ -30,6 +30,9 @@ const nextConfig = {
   // Redirects: apex→www, legacy WordPress/GSC 404 recovery
   async redirects() {
     return [
+      // This site has no Google Business Profile or office of its own
+      { source: "/directions", destination: "/contact", permanent: true },
+      { source: "/google-business", destination: "/contact", permanent: true },
       // Legacy WordPress paths — 301 away from Vercel WAF 403s (GSC “access forbidden”)
       {
         source: "/wp-admin",

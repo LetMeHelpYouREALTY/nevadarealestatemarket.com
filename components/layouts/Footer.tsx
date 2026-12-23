@@ -179,22 +179,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/directions"
-                  className="text-slate-300 hover:text-white transition-colors text-sm"
-                >
-                  Office Directions
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/google-business"
-                  className="text-slate-300 hover:text-white transition-colors text-sm"
-                >
-                  Google Business Profile
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/contact"
                   className="text-slate-300 hover:text-white transition-colors text-sm"
                 >

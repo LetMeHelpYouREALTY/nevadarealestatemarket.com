@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { Phone, CalendarDays, Star, MapPin, Clock } from "lucide-react";
+import { Phone, CalendarDays, MapPin, Clock } from "lucide-react";
 import { agentInfo, officeInfo, businessHours } from "@/lib/site-config";
 
 type GbpEngageBarProps = {
@@ -8,8 +7,7 @@ type GbpEngageBarProps = {
 };
 
 /**
- * Visible NAP + Call / Directions / Google Reviews on every page.
- * Matches GBP name, address, phone, and hours for Maps prominence.
+ * Name, service area, phone, hours, and Call / Book a call on every page.
  */
 export function GbpEngageBar({
   variant = "light",
@@ -34,7 +32,7 @@ export function GbpEngageBar({
 
   return (
     <section
-      aria-label="Office location, hours, and Google Maps actions"
+      aria-label="Contact Dr. Jan Duffy"
       className={`${wrap} ${className}`.trim()}
     >
       <div
@@ -43,7 +41,7 @@ export function GbpEngageBar({
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-blue-600 mb-1">
-              Google Business Profile
+              Contact Dr. Jan Duffy
             </p>
             <p className="font-semibold text-sm md:text-base leading-snug">
               {officeInfo.name}
@@ -76,21 +74,6 @@ export function GbpEngageBar({
               <CalendarDays className="h-4 w-4" aria-hidden />
               Book a call
             </a>
-            <a
-              href={officeInfo.googleReviewsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold no-underline hover:no-underline transition-colors ${btnGhost}`}
-            >
-              <Star className="h-4 w-4 text-yellow-500" aria-hidden />
-              Google Reviews
-            </a>
-            <Link
-              href="/contact"
-              className={`inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold no-underline hover:no-underline transition-colors ${btnGhost}`}
-            >
-              Visit office
-            </Link>
           </div>
         </div>
       </div>

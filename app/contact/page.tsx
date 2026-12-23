@@ -89,7 +89,7 @@ export default function ContactPage() {
         hero={getHeroImageByKey("contact")}
         badge="Call or Text (702) 500-1955"
         title="Contact Dr. Jan Duffy — Henderson Luxury Real Estate"
-        subtitle="Henderson office open daily 6 AM – 9 PM — Nevada market guidance from Dr. Jan Duffy."
+        subtitle="Call or text daily, 6 AM – 9 PM, to set a time to meet — Nevada market guidance from Dr. Jan Duffy."
         className="pt-24"
       />
       <main className="pt-8 pb-16">
@@ -219,7 +219,7 @@ export default function ContactPage() {
                   </h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property
-                    showing, or in-person meeting at our office.
+                    showing, or an in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget height="600px" />

@@ -155,7 +155,6 @@ export const marketResourceLinks = [
   { href: "/home-valuation", label: "Free Home Valuation" },
   { href: "/compare-communities", label: "Compare Communities" },
   { href: "/maps", label: "Interactive Maps" },
-  { href: "/directions", label: "Office Directions" },
   { href: "/clark-county-housing-market", label: "Clark County Data" },
   { href: "/nevada-housing-forecast", label: "2026 Forecast" },
 ] as const;

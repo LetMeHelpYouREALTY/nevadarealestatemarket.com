@@ -55,8 +55,6 @@ interface ReviewsSectionProps {
   title?: string;
   /** Custom subtitle */
   subtitle?: string;
-  /** Google Business Profile URL */
-  googleReviewsUrl?: string;
   /** Custom class name */
   className?: string;
 }
@@ -65,7 +63,6 @@ export default function ReviewsSection({
   reviews = defaultReviews,
   title = "What Our Clients Say",
   subtitle = "Real testimonials from satisfied clients across Las Vegas and Henderson",
-  googleReviewsUrl = "https://www.google.com/maps/search/?api=1&query=Henderson+MacDonald+Highlands+Real+Estate+Dr+Jan+Duffy",
   className = "",
 }: ReviewsSectionProps) {
   return (
@@ -164,18 +161,6 @@ export default function ReviewsSection({
           ))}
         </div>
 
-        {/* Google Reviews CTA */}
-        <div className="text-center mt-12">
-          <a
-            href={googleReviewsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
-          >
-            Read More Reviews on Google
-            <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-          </a>
-        </div>
       </div>
     </section>
   );

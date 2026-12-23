@@ -14,7 +14,7 @@ type GbpPostsFeedProps = {
  */
 export function GbpPostsFeed({
   limit = 4,
-  heading = "Latest Google Business updates",
+  heading = "Latest market updates",
   className = "",
 }: GbpPostsFeedProps) {
   const posts = getRecentGbpPosts(limit);
@@ -28,8 +28,7 @@ export function GbpPostsFeed({
         {heading}
       </h2>
       <p className="text-slate-600 mb-8 max-w-2xl">
-        The same market notes we post to Google Business Profile — so searchers
-        who land here see current Henderson and Las Vegas Valley guidance.
+        Current Henderson and Las Vegas Valley market notes from Dr. Jan Duffy.
       </p>
       <div className="grid gap-6 md:grid-cols-2">
         {posts.map((post) => (

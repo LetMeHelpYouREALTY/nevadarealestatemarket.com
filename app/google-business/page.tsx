@@ -391,14 +391,6 @@ export default function GoogleBusinessPage() {
                 sharing your experience. Mention your neighborhood, type of
                 transaction, and what made the experience valuable.
               </p>
-              <a
-                href={officeInfo.googleReviewsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
-              >
-                Leave a Google Review
-              </a>
             </div>
           </section>
 

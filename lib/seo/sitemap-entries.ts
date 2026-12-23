@@ -100,12 +100,6 @@ export function getSitemapGroups(): SitemapGroup[] {
           changeFrequency: "monthly",
         },
         {
-          path: "/directions",
-          label: "Office Directions",
-          priority: 0.95,
-          changeFrequency: "monthly",
-        },
-        {
           path: "/faq",
           label: "FAQ",
           priority: 0.8,
@@ -120,12 +114,6 @@ export function getSitemapGroups(): SitemapGroup[] {
         {
           path: "/why-berkshire-hathaway",
           label: "Why Berkshire Hathaway",
-          priority: 0.9,
-          changeFrequency: "monthly",
-        },
-        {
-          path: "/google-business",
-          label: "Google Business Profile",
           priority: 0.9,
           changeFrequency: "monthly",
         },

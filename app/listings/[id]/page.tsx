@@ -65,10 +65,6 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
           <Link href="/contact" className="text-blue-700 underline">
             Contact
           </Link>
-          {" · "}
-          <Link href="/directions" className="text-blue-700 underline">
-            Directions
-          </Link>
         </p>
       </main>
     </SitePage>
