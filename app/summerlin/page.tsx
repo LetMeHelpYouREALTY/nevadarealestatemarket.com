@@ -25,7 +25,7 @@ const breadcrumbs = [
 const faqs = [
   {
     question: "What is the median home price in Summerlin?",
-    answer: `Summerlin's median home price is approximately ${marketStats.summerlin.medianPriceFormatted} as of January 2026, with luxury communities like The Ridges commanding significantly higher price points.`,
+    answer: "Summerlin medians differ by ZIP code. November 2026 (Rechat market data): $444,944 in 89134, $1,000,000 in 89135, $730,000 in 89138 and $785,000 in 89144.",
   },
   {
     question: "Why do buyers choose Summerlin over other Las Vegas areas?",

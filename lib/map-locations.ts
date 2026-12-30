@@ -106,7 +106,7 @@ export const mapLocations: MapLocation[] = [
       {
         question: "What is the median home price in Henderson?",
         answer:
-          "As of January 2026, the Henderson median is approximately $485,000. Lake Las Vegas and MacDonald Ranch trade at luxury price points.",
+          "November 2026: the City of Henderson's median sale price was $472,375, down 6.5% from November 2025, with 238 sales (Rechat market data). Lake Las Vegas and MacDonald Ranch trade above the city median.",
       },
       {
         question: "Who is the best realtor in Henderson NV?",
@@ -147,7 +147,7 @@ export const mapLocations: MapLocation[] = [
       {
         question: "What is the Summerlin median home price?",
         answer:
-          "Summerlin's median home price is approximately $625,000 as of January 2026, with luxury communities like The Ridges commanding significantly more.",
+          "Summerlin medians differ by ZIP code. November 2026 (Rechat market data): $444,944 in 89134, $1,000,000 in 89135, $730,000 in 89138 and $785,000 in 89144.",
       },
     ],
   },
@@ -179,7 +179,7 @@ export const mapLocations: MapLocation[] = [
       {
         question: "What is the Las Vegas median home price in 2026?",
         answer:
-          "The Las Vegas Valley median is approximately $450,000 with 28 average days on market as of January 2026.",
+          "Las Vegas REALTORS® reported a $476,000 Southern Nevada single-family median for November 2026, down 2.7% year over year, with nearly a seven-month supply and 7,753 homes listed without offers.",
       },
       {
         question:

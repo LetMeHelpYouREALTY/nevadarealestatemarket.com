@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title:
     "Berkshire Hathaway HomeServices The Ridges | Las Vegas Luxury Real Estate",
   description:
-    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Median price $2.5M. Call (702) 500-1955.",
+    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Median $1,000,000 (Nov 2026). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -35,7 +35,7 @@ const faqSchema = {
       name: "What is the current median home price in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views.",
+        text: "November 2026 data: ZIP 89135, which takes in The Ridges and much of Summerlin South, recorded 35 closed sales and a $1,000,000 median sale price, with 320 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).",
       },
     },
     {
@@ -116,34 +116,27 @@ export default function TheRidgesPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              The Ridges Luxury Market | January 2026
+              The Ridges (ZIP 89135) Market Data | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $2.5M
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
+                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  67 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-green-400 mb-1">35</div>
+                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">42</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">320</div>
+                <div className="text-slate-300 text-sm">Homes listed for sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +8.2%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">45 days</div>
+                <div className="text-slate-300 text-sm">Median days on market</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89135, which takes in The Ridges and much of Summerlin South (November 2026 closed sales, Rechat)</p>
           </section>
 
           {/* Main Content */}
@@ -420,15 +413,7 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                The current Ridges market shows{" "}
-                <strong>42 active listings</strong> with homes averaging
-                <strong> 67 days on market</strong>—longer than the valley
-                average, reflecting the careful consideration luxury buyers give
-                to properties at this level. The median price of
-                <strong> $2.5 million</strong> represents exceptional value
-                compared to comparable communities in California or Hawaii.
-                Properties range from $1.5 million to over $15 million for the
-                most spectacular custom estates.
+                ZIP 89135, which takes in The Ridges and much of Summerlin South, closed 35 sales in November 2026 at a $1,000,000 median, with 320 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not The Ridges alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
@@ -473,10 +458,7 @@ export default function TheRidgesPage() {
                   What is the current median home price in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, The Ridges median home price is $2.5
-                  million. Properties range from $1.5 million for smaller homes
-                  to over $15 million for custom estates with Strip and Red Rock
-                  views.
+                  November 2026 data: ZIP 89135, which takes in The Ridges and much of Summerlin South, recorded 35 closed sales and a $1,000,000 median sale price, with 320 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -539,7 +521,7 @@ export default function TheRidgesPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 30, 2026
         </div>
       </main>
       <Footer />

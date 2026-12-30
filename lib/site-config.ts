@@ -396,7 +396,7 @@ export const commonFAQs = {
     {
       question: "What is the average home price in Henderson in 2026?",
       answer:
-        "As of January 2026, the Henderson median home price is $485,000, up 5.1% year-over-year. Luxury communities like Lake Las Vegas and MacDonald Ranch command higher price points. Contact Dr. Jan Duffy at (702) 500-1955 for current market data in your target neighborhood.",
+        "November 2026: the City of Henderson's median sale price was $472,375, down 6.5% from November 2025, with 238 sales (Rechat market data). Lake Las Vegas and MacDonald Ranch trade above the city median.",
     },
     {
       question: "What is Dr. Jan Duffy's experience in Henderson real estate?",

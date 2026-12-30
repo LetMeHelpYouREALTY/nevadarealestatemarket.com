@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   title: "Berkshire Hathaway HomeServices Green Valley | Henderson Real Estate",
   description:
-    "Find Green Valley homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's original master-planned community. Median price $520K. Call (702) 500-1955.",
+    "Find Green Valley homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's original master-planned community. Median $400,000 (Nov 2026). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Green Valley",
     "Green Valley homes for sale",
@@ -40,7 +40,7 @@ const faqSchema = {
       name: "What is the current median home price in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation year-over-year. Prices range from $400,000 for smaller homes to over $1.2 million for luxury properties.",
+        text: "November 2026 data: ZIP 89014, which covers much of Green Valley, recorded 27 closed sales and a $400,000 median sale price, with 137 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).",
       },
     },
     {
@@ -122,34 +122,27 @@ export default function GreenValleyPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Green Valley Real Estate Market | January 2026
+              Green Valley (ZIP 89014) Market Data | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $520,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$400,000</div>
+                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  26 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-green-400 mb-1">27</div>
+                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">187</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">137</div>
+                <div className="text-slate-300 text-sm">Homes listed for sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +4.8%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
+                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89014, which covers much of Green Valley (November 2026 closed sales, Rechat)</p>
           </section>
 
           {/* Main Content */}
@@ -391,14 +384,7 @@ export default function GreenValleyPage() {
               </div>
 
               <p className="mt-8">
-                The current Green Valley market shows{" "}
-                <strong>187 active listings</strong> with homes averaging{" "}
-                <strong>26 days on market</strong>. The median price of{" "}
-                <strong>$520,000</strong>
-                reflects demand for 1970s–1990s housing stock with mature
-                landscaping. Properties range from well-maintained townhomes in
-                the $400,000s to custom homes exceeding $1.2 million in Green
-                Valley's more luxury enclaves.
+                ZIP 89014, which covers much of Green Valley, closed 27 sales in November 2026 at a $400,000 median, with 137 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not Green Valley alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong>{" "}
@@ -425,10 +411,7 @@ export default function GreenValleyPage() {
                   What is the current median home price in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Green Valley's median home price is
-                  $520,000, with 4.8% appreciation year-over-year. Prices range
-                  from $400,000 for smaller homes to over $1.2 million for
-                  luxury properties.
+                  November 2026 data: ZIP 89014, which covers much of Green Valley, recorded 27 closed sales and a $400,000 median sale price, with 137 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -490,7 +473,7 @@ export default function GreenValleyPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 30, 2026
         </div>
       </main>
       <Footer />

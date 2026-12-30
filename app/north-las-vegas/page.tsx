@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What is the median home price in North Las Vegas?",
     answer:
-      "The North Las Vegas median is approximately $385,000 as of January 2026, with many new-build communities offering incentives for buyers.",
+      "The City of North Las Vegas recorded a $408,000 median sale price in November 2026, down 4.0% from a year earlier (Rechat market data).",
   },
 ];
 
