@@ -115,7 +115,7 @@ export const COMMUNITY_HERO_IMAGES: Record<string, HeroImage> = {
   },
   eldorado: {
     src: "/images/neighborhoods/eldorado.jpg",
-    alt: "Eldorado North Las Vegas established suburban homes",
+    alt: "Eldorado North Las Vegas suburban homes with mature landscaping",
   },
   "villages-tule-springs": {
     src: "/images/neighborhoods/villages-tule-springs.jpg",

@@ -321,10 +321,6 @@ export default function CaliforniaRelocatorPage() {
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Public crime maps online
-                    </li>
-                    <li className="flex items-center">
-                      <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
                       New construction options
                     </li>
                   </ul>
@@ -488,37 +484,18 @@ export default function CaliforniaRelocatorPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What about schools compared to California?
+                  How do school assignments work in Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's,
-                  but individual schools in Summerlin and Henderson rate highly.
-                  Many California families choose areas with parks and trails or
-                  consider private options. Dr. Jan provides school-specific
-                  guidance for every neighborhood.
+                  Public school assignments are set by Clark County School
+                  District by address, so check zoning with CCSD. Private options
+                  are also available. Dr. Jan can name the schools assigned to any
+                  home you're considering.
                 </p>
               </div>
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I've helped hundreds of California families make the move to
-                Las Vegas. The most common reaction? 'Why didn't we do this
-                sooner?' Between the tax savings, the space, and the lifestyle,
-                most clients can't believe what their California equity buys
-                here. As a <strong>Berkshire Hathaway HomeServices</strong>{" "}
-                agent, I coordinate with our California offices to make the
-                transition seamless—you don't have to figure this out alone."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada
-                Properties
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

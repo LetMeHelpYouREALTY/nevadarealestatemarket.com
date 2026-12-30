@@ -192,9 +192,6 @@ export const agentStats = {
   servingSince: 2013,
   transactionsClosed: 500,
   volumeClosed: "$127M+",
-  averageRating: 5.0,
-  reviewCount: 50,
-  ranking: "5.0★ on Realtor.com (50 reviews)",
 };
 
 // Value Propositions
@@ -238,7 +235,7 @@ export const neighborhoods = [
     name: "Green Valley Ranch",
     slug: "green-valley-ranch",
     description:
-      "Established Henderson master-planned community with resort-style amenities",
+      "Henderson master-planned community with resort-style amenities",
     medianPrice: "$520,000",
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
@@ -375,13 +372,9 @@ export const services = [
 
 // Expert quotes from Dr. Jan Duffy
 export const expertQuotes = {
-  market: `"The Henderson luxury market remains strong heading into 2026. Communities like MacDonald Ranch, Seven Hills, and Lake Las Vegas continue to attract discerning buyers seeking premier estates and custom builds."`,
   buyers: `"My job isn't just to show you houses—it's to make sure you don't overpay, that you understand what you're buying, and that you're protected through every step of the transaction."`,
   sellers: `"Pricing your home correctly from day one is the single most important factor in getting top dollar. Overpriced homes sit, and every day on market costs you money."`,
-  luxury: `"Luxury buyers expect discretion, market expertise, and flawless execution. In this price range, one wrong move can cost hundreds of thousands of dollars."`,
-  investment: `"Henderson rental yields are among the best in Southern Nevada. But you need to know which neighborhoods are appreciating and which have peaked."`,
   relocation: `"Moving to Henderson is about finding the right community fit—whether that's Lake Las Vegas waterfront living, Seven Hills views, or Green Valley Ranch walkability to The District."`,
-  newConstruction: `"Builders have sales agents who work for them, not you. Having your own representation costs you nothing but can save you tens of thousands in upgrades and negotiations."`,
   valueProposition: `"When clients ask why they should choose a Berkshire Hathaway HomeServices agent, I tell them: you're not just getting me—you're getting a global network of 50,000 agents, world-class marketing, and a brand that's synonymous with trust."`,
 };
 

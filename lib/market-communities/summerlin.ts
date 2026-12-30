@@ -119,7 +119,7 @@ export const summerlinCommunities: MarketCommunity[] = [
   {
     slug: "the-vistas",
     name: "The Vistas",
-    tagline: "Established luxury with mountain and valley views",
+    tagline: "Luxury homes with mountain and valley views",
     priceRange: "$650K – $2M",
     description: `The Vistas is a fully built-out Summerlin West luxury village with wide streets, mature landscaping, and valley and mountain views. Guard-gated neighborhoods sit alongside non-gated custom sections. Homes range from 2,500-square-foot resales to custom estates on cul-de-sac lots. With no remaining construction phases, buyers get finished streetscapes and no builder traffic — a practical premium for relocating executives and downsizers.`,
     highlights: [

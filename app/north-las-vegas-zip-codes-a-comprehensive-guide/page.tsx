@@ -64,7 +64,7 @@ export default function NorthLasVegasZipCodesPage() {
             "These zips cover most owner-occupied searches inside North Las Vegas city limits and adjacent master plans:",
           ],
           bullets: [
-            "89030 — established central NLV housing stock",
+            "89030 — older central NLV housing stock",
             "89031 — large residential footprint with mixed ages of homes",
             "89032 — mid-city neighborhoods with ownership and rental mix",
             "89081 — growth corridors and newer subdivisions",

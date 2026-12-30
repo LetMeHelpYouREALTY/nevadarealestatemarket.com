@@ -283,9 +283,7 @@ export default function NorthLasVegasPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  North Las Vegas is served by Clark County School District,
-                  with newer schools in master-planned communities often
-                  performing above area averages:
+                  North Las Vegas is served by Clark County School District, with newer schools in master-planned communities (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -405,7 +403,7 @@ export default function NorthLasVegasPage() {
                       KB Home, Lennar. $380K-$500K.
                     </li>
                     <li>
-                      <strong>Valley Vista:</strong> Family-focused with parks,
+                      <strong>Valley Vista:</strong> Parks and community
                       pools. Century Communities. $350K-$450K.
                     </li>
                     <li>
@@ -462,23 +460,6 @@ export default function NorthLasVegasPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I tell first-time buyers the truth: you don't need to stretch
-                your budget to own a great home. North Las Vegas offers
-                brand-new construction with modern features at prices that let
-                you build wealth instead of struggling with payments. As a
-                Berkshire Hathaway HomeServices agent, my job is to find the
-                right fit—not the highest price."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada
-                Properties
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

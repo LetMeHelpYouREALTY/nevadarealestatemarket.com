@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
     description:
-      "Close-knit community with guard-gated security. Lower HOA fees, Henderson safety. From $380K. Dr. Jan Duffy, BHHS.",
+      "Close-knit community with guard-gated security. Lower HOA fees. From $380K. Dr. Jan Duffy, BHHS.",
     type: "website",
   },
 };
@@ -387,24 +387,6 @@ export default function SoleraAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Solera at Anthem is perfect for buyers who find Sun City
-                overwhelming. It's intimate, genuinely guard-gated, and everyone
-                is actually 55+. The community feels like a neighborhood, not a
-                small city. As a{" "}
-                <strong>Berkshire Hathaway HomeServices</strong> agent, I often
-                recommend Solera to buyers who prioritize community connection
-                over endless amenities."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada
-                Properties
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

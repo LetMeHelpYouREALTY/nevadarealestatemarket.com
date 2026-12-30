@@ -130,7 +130,7 @@ const neighborhoods = [
   {
     name: "Green Valley",
     description:
-      "Established Henderson community with mature landscaping and golf courses",
+      "Henderson community with mature landscaping and golf courses",
     medianPrice: "$520,000",
     daysOnMarket: 26,
   },

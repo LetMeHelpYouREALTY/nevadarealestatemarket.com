@@ -91,7 +91,7 @@ const popularRelocationAreas = [
   },
   {
     name: "Inspirada",
-    best: "Active adults, new-home buyers",
+    best: "New-home buyers, relocators",
     highlights:
       "Resort-style pools, extensive trails, new homes, Henderson convenience",
     from: "$450K",

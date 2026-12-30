@@ -70,7 +70,7 @@ export default function SilverstoneRanchPage() {
             "Single-family product with varied square footage",
             "Golf and recreation amenities (confirm current HOA access rules)",
             "Mountain views on select lots",
-            "Established landscaping vs raw new-build streets",
+            "Mature landscaping vs raw new-build streets",
           ],
         },
         {

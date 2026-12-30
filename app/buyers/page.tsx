@@ -98,7 +98,7 @@ const neighborhoods = [
   {
     name: "Green Valley",
     price: "$520K",
-    description: "Established with mature landscaping",
+    description: "Mature landscaping",
   },
   {
     name: "The Ridges",
@@ -322,7 +322,7 @@ export default function BuyersPage() {
                 <p className="text-slate-600 text-sm mb-3">
                   0% state income tax, 40-60% lower home prices. See what your
                   CA equity buys in Las Vegas. Dr. Jan specializes in helping
-                  California families transition to Nevada.
+                  California buyers transition to Nevada.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">
                   Learn More →

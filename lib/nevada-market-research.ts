@@ -75,7 +75,7 @@ export const clarkCountyDemographics = {
     {
       name: "Henderson",
       population: "350,000+",
-      role: "Family & luxury corridor",
+      role: "Master-plan & luxury corridor",
     },
     {
       name: "North Las Vegas",
@@ -326,7 +326,7 @@ export const expandedMarketFaqs: Record<string, FAQItem[]> = {
     {
       question: "North Las Vegas vs Henderson for first-time buyers?",
       answer:
-        "North Las Vegas ($420K median) offers the lowest entry point with new construction incentives. Henderson ($492K median) costs more but delivers parks and trails, safety ratings, and resale strength.",
+        "North Las Vegas ($420K median) offers the lowest entry point with new construction incentives. Henderson ($492K median) costs more but delivers parks and trails and resale strength.",
     },
     {
       question: "Which Las Vegas area appreciates fastest?",

@@ -28,7 +28,7 @@ const neighborhoodSchema = {
   "@type": "Place",
   name: "Henderson, Nevada",
   description:
-    "Nevada's second-largest city known for safety, schools, and amenity-rich communities",
+    "Nevada's second-largest city known for parks, trails, and amenity-rich communities",
   geo: {
     "@type": "GeoCoordinates",
     latitude: "36.0395",
@@ -61,7 +61,7 @@ const faqSchema = {
       name: "What are the best neighborhoods in Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson's top neighborhoods include Green Valley (established, mature landscaping), Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (park-centered), and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.",
+        text: "Henderson's top neighborhoods include Green Valley (mature landscaping), Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (park-centered), and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.",
       },
     },
     {
@@ -187,7 +187,7 @@ export default function HendersonPage() {
               </p>
               <p>
                 The Henderson real estate market offers remarkable diversity.
-                From the established tree-lined streets of{" "}
+                From the tree-lined streets of{" "}
                 <strong>Green Valley</strong> to the resort-style amenities of{" "}
                 <strong>Inspirada</strong>, from the luxury estates of{" "}
                 <strong>MacDonald Highlands</strong> to the waterfront
@@ -242,9 +242,7 @@ export default function HendersonPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Henderson offers some of Nevada's nearby public schools through
-                  Clark County School District, plus excellent charter and
-                  private options:
+                  Henderson is served by Clark County School District, plus charter and private options (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -252,7 +250,7 @@ export default function HendersonPage() {
                       Elementary Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• John C. Vanderburg (9/10)</li>
+                      <li>• John C. Vanderburg</li>
                       <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Pinecrest Academy (Charter)</li>
@@ -264,7 +262,7 @@ export default function HendersonPage() {
                       Middle & High Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Green Valley High School</li>
                       <li>• Foothill High School</li>
                       <li>• Bob Miller Middle School</li>
@@ -513,7 +511,7 @@ export default function HendersonPage() {
                 </h3>
                 <p className="text-slate-600">
                   Henderson's top neighborhoods include Green Valley
-                  (established, mature landscaping), Inspirada (resort-style
+                  (mature landscaping), Inspirada (resort-style
                   amenities), MacDonald Highlands (luxury), Anthem
                   (park-centered), and Lake Las Vegas (waterfront living). Each
                   offers distinct lifestyle options.
