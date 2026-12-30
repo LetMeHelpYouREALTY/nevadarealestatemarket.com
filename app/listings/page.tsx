@@ -129,8 +129,7 @@ const neighborhoods = [
   },
   {
     name: "Green Valley",
-    description:
-      "Henderson community with mature landscaping and golf courses",
+    description: "Henderson community with mature landscaping and golf courses",
     medianPrice: "$400,000 (ZIP 89014, Nov 2026)",
     daysOnMarket: 26,
   },
@@ -384,27 +383,42 @@ export default function ListingsPage() {
               Las Vegas Real Estate Market Statistics
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Southern Nevada, November 2026 (Las Vegas REALTORS®): single-family median $476,000, down 2.7% year over year; 1,299 homes sold, down 15.5%; nearly a seven-month supply.
+              Southern Nevada, November 2026 (Las Vegas REALTORS®):
+              single-family median $476,000, down 2.7% year over year; 1,299
+              homes sold, down 15.5%; nearly a seven-month supply.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">$476K</div>
-                <div className="text-sm text-slate-600">Single-family median</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  $476K
+                </div>
+                <div className="text-sm text-slate-600">
+                  Single-family median
+                </div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">1,299</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  1,299
+                </div>
                 <div className="text-sm text-slate-600">Homes sold</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">7,753</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  7,753
+                </div>
                 <div className="text-sm text-slate-600">Without offers</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">-15.5%</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  -15.5%
+                </div>
                 <div className="text-sm text-slate-600">Sales vs Nov 2025</div>
               </div>
             </div>
-            <p className="text-xs text-slate-500 text-center mt-4">Source: Las Vegas REALTORS® November 2026 report, released December 8, 2026</p>
+            <p className="text-xs text-slate-500 text-center mt-4">
+              Source: Las Vegas REALTORS® November 2026 report, released
+              December 8, 2026
+            </p>
           </section>
 
           {/* Home Buying Process */}

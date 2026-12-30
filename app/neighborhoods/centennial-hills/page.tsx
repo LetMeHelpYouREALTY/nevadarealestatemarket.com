@@ -126,39 +126,54 @@ export default function CentennialHillsPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$564,888</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $564,888
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">37</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">282</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
-                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  $476,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Southern Nevada median (LVR)
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89149, which covers much of Centennial Hills (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              ZIP 89149, which covers much of Centennial Hills (November 2026
+              closed sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas Master-Planned
-                Community
+                Centennial Hills: Northwest Las Vegas Master-Planned Community
               </h2>
               <HeadingPhoto heading="Centennial Hills: Northwest Las Vegas Master-Planned Community" />
               <p>
-                <strong>Centennial Hills</strong> is a northwest Las Vegas master
-                plan with mature landscaping. While newer communities like Skye
-                Canyon attract attention, Centennial Hills offers older
-                neighborhoods with named Clark County School District campuses
-                and landscaping that has grown in over nearly two decades.
+                <strong>Centennial Hills</strong> is a northwest Las Vegas
+                master plan with mature landscaping. While newer communities
+                like Skye Canyon attract attention, Centennial Hills offers
+                older neighborhoods with named Clark County School District
+                campuses and landscaping that has grown in over nearly two
+                decades.
                 <strong> Berkshire Hathaway HomeServices</strong> helps buyers
                 discover why Centennial Hills remains one of the valley's most
                 desirable addresses.
@@ -178,11 +193,12 @@ export default function CentennialHillsPage() {
                 </strong>{" "}
                 has represented Centennial Hills buyers and sellers since the
                 community's earliest phases. Dr. Jan Duffy knows which streets
-                offer the best mountain views, which schools are assigned to each
-                street (check zoning with CCSD), and which HOAs maintain their communities to the highest
-                standards. This deep local knowledge, combined with the BHHS
-                commitment to client service, ensures Centennial Hills buyers
-                and sellers receive exceptional representation.
+                offer the best mountain views, which schools are assigned to
+                each street (check zoning with CCSD), and which HOAs maintain
+                their communities to the highest standards. This deep local
+                knowledge, combined with the BHHS commitment to client service,
+                ensures Centennial Hills buyers and sellers receive exceptional
+                representation.
               </p>
 
               {/* Community Highlights */}
@@ -200,10 +216,10 @@ export default function CentennialHillsPage() {
                   <p className="text-slate-600">
                     Centennial Hills has matured into a true community with
                     parks, trail access, and the Centennial Hills Town Center.
-                    The area features multiple parks including the
-                    popular Centennial Hills Park, community events throughout
-                    the year, and the kind of neighborhood stability that
-                    creates lifelong friendships and strong property values.
+                    The area features multiple parks including the popular
+                    Centennial Hills Park, community events throughout the year,
+                    and the kind of neighborhood stability that creates lifelong
+                    friendships and strong property values.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -429,7 +445,12 @@ export default function CentennialHillsPage() {
               </div>
 
               <p className="mt-8">
-                ZIP 89149, which covers much of Centennial Hills, closed 37 sales in November 2026 at a $564,888 median, with 282 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not Centennial Hills alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                ZIP 89149, which covers much of Centennial Hills, closed 37
+                sales in November 2026 at a $564,888 median, with 282 homes
+                listed for sale (Rechat market data). These figures cover the
+                full ZIP code, not Centennial Hills alone. Southern Nevada:
+                $476,000 single-family median, 7,753 homes without offers,
+                nearly a seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
@@ -444,7 +465,6 @@ export default function CentennialHillsPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -456,7 +476,11 @@ export default function CentennialHillsPage() {
                   What is the current median home price in Centennial Hills?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: ZIP 89149, which covers much of Centennial Hills, recorded 37 closed sales and a $564,888 median sale price, with 282 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: ZIP 89149, which covers much of Centennial
+                  Hills, recorded 37 closed sales and a $564,888 median sale
+                  price, with 282 homes listed for sale. Source: Rechat market
+                  data. Southern Nevada overall: $476,000 single-family median,
+                  down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

@@ -134,23 +134,39 @@ export default function HendersonPage() {
             <HeadingPhoto heading="Henderson Market Data | November 2026" />
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$472,375</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $472,375
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">238</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  238
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">2,088</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-300 mb-1">-6.5%</div>
-                <div className="text-slate-300 text-sm">Change from Nov 2025</div>
+                <div className="text-3xl font-bold text-amber-300 mb-1">
+                  -6.5%
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Change from Nov 2025
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">The City of Henderson (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              The City of Henderson (November 2026 closed sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -180,11 +196,10 @@ export default function HendersonPage() {
               </p>
               <p>
                 The Henderson real estate market offers remarkable diversity.
-                From the tree-lined streets of{" "}
-                <strong>Green Valley</strong> to the resort-style amenities of{" "}
-                <strong>Inspirada</strong>, from the luxury estates of{" "}
-                <strong>MacDonald Highlands</strong> to the waterfront
-                properties at
+                From the tree-lined streets of <strong>Green Valley</strong> to
+                the resort-style amenities of <strong>Inspirada</strong>, from
+                the luxury estates of <strong>MacDonald Highlands</strong> to
+                the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Henderson has a community for
                 every lifestyle and budget.
                 <strong>
@@ -235,7 +250,8 @@ export default function HendersonPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Henderson is served by Clark County School District, plus charter and private options (check zoning with CCSD):
+                  Henderson is served by Clark County School District, plus
+                  charter and private options (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -430,7 +446,11 @@ export default function HendersonPage() {
               </div>
 
               <p className="mt-8">
-                The City of Henderson closed 238 sales in November 2026 at a $472,375 median, down 6.5% from November 2025, with 2,088 homes listed for sale (Rechat market data). Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                The City of Henderson closed 238 sales in November 2026 at a
+                $472,375 median, down 6.5% from November 2025, with 2,088 homes
+                listed for sale (Rechat market data). Southern Nevada: $476,000
+                single-family median, 7,753 homes without offers, nearly a
+                seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
@@ -473,7 +493,12 @@ export default function HendersonPage() {
                   What is the current median home price in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: the City of Henderson recorded 238 closed sales and a $472,375 median sale price, down 6.5% from November 2025, with 2,088 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: the City of Henderson recorded 238 closed
+                  sales and a $472,375 median sale price, down 6.5% from
+                  November 2025, with 2,088 homes listed for sale. Source:
+                  Rechat market data. Southern Nevada overall: $476,000
+                  single-family median, down 2.7% year over year (Las Vegas
+                  REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -493,11 +518,10 @@ export default function HendersonPage() {
                   What are the best neighborhoods in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson's top neighborhoods include Green Valley
-                  (mature landscaping), Inspirada (resort-style
-                  amenities), MacDonald Highlands (luxury), Anthem
-                  (park-centered), and Lake Las Vegas (waterfront living). Each
-                  offers distinct lifestyle options.
+                  Henderson's top neighborhoods include Green Valley (mature
+                  landscaping), Inspirada (resort-style amenities), MacDonald
+                  Highlands (luxury), Anthem (park-centered), and Lake Las Vegas
+                  (waterfront living). Each offers distinct lifestyle options.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

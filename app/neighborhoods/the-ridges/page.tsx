@@ -120,23 +120,38 @@ export default function TheRidgesPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $1,000,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">35</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">320</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">45 days</div>
-                <div className="text-slate-300 text-sm">Median days on market</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  45 days
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median days on market
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89135, which takes in The Ridges and much of Summerlin South (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              ZIP 89135, which takes in The Ridges and much of Summerlin South
+              (November 2026 closed sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -413,7 +428,12 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                ZIP 89135, which takes in The Ridges and much of Summerlin South, closed 35 sales in November 2026 at a $1,000,000 median, with 320 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not The Ridges alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                ZIP 89135, which takes in The Ridges and much of Summerlin
+                South, closed 35 sales in November 2026 at a $1,000,000 median,
+                with 320 homes listed for sale (Rechat market data). These
+                figures cover the full ZIP code, not The Ridges alone. Southern
+                Nevada: $476,000 single-family median, 7,753 homes without
+                offers, nearly a seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
@@ -458,7 +478,12 @@ export default function TheRidgesPage() {
                   What is the current median home price in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: ZIP 89135, which takes in The Ridges and much of Summerlin South, recorded 35 closed sales and a $1,000,000 median sale price, with 320 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: ZIP 89135, which takes in The Ridges and
+                  much of Summerlin South, recorded 35 closed sales and a
+                  $1,000,000 median sale price, with 320 homes listed for sale.
+                  Source: Rechat market data. Southern Nevada overall: $476,000
+                  single-family median, down 2.7% year over year (Las Vegas
+                  REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -466,10 +491,10 @@ export default function TheRidgesPage() {
                   How exclusive is The Ridges community?
                 </h3>
                 <p className="text-slate-600">
-                  The Ridges is a guard-gated Summerlin community
-                  with 24/7 guard-gated security, only 900 home sites across six
-                  distinct villages, and strict architectural guidelines
-                  ensuring estate-quality construction throughout.
+                  The Ridges is a guard-gated Summerlin community with 24/7
+                  guard-gated security, only 900 home sites across six distinct
+                  villages, and strict architectural guidelines ensuring
+                  estate-quality construction throughout.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

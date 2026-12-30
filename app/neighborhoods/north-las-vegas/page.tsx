@@ -123,23 +123,39 @@ export default function NorthLasVegasPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$408,000</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $408,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">133</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  133
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">974</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-300 mb-1">-4.0%</div>
-                <div className="text-slate-300 text-sm">Change from Nov 2025</div>
+                <div className="text-3xl font-bold text-amber-300 mb-1">
+                  -4.0%
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Change from Nov 2025
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">The City of North Las Vegas (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              The City of North Las Vegas (November 2026 closed sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -276,7 +292,9 @@ export default function NorthLasVegasPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  North Las Vegas is served by Clark County School District, with newer schools in master-planned communities (check zoning with CCSD):
+                  North Las Vegas is served by Clark County School District,
+                  with newer schools in master-planned communities (check zoning
+                  with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -396,8 +414,8 @@ export default function NorthLasVegasPage() {
                       KB Home, Lennar. $380K-$500K.
                     </li>
                     <li>
-                      <strong>Valley Vista:</strong> Parks and community
-                      pools. Century Communities. $350K-$450K.
+                      <strong>Valley Vista:</strong> Parks and community pools.
+                      Century Communities. $350K-$450K.
                     </li>
                     <li>
                       <strong>Camino Al Norte:</strong> Growing area near 215.
@@ -431,7 +449,11 @@ export default function NorthLasVegasPage() {
               </div>
 
               <p className="mt-8">
-                The City of North Las Vegas closed 133 sales in November 2026 at a $408,000 median, down 4.0% from November 2025, with 974 homes listed for sale (Rechat market data). Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                The City of North Las Vegas closed 133 sales in November 2026 at
+                a $408,000 median, down 4.0% from November 2025, with 974 homes
+                listed for sale (Rechat market data). Southern Nevada: $476,000
+                single-family median, 7,753 homes without offers, nearly a
+                seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
@@ -446,7 +468,6 @@ export default function NorthLasVegasPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -458,7 +479,11 @@ export default function NorthLasVegasPage() {
                   What is the current median home price in North Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: the City of North Las Vegas recorded 133 closed sales and a $408,000 median sale price, down 4.0% from November 2025, with 974 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: the City of North Las Vegas recorded 133
+                  closed sales and a $408,000 median sale price, down 4.0% from
+                  November 2025, with 974 homes listed for sale. Source: Rechat
+                  market data. Southern Nevada overall: $476,000 single-family
+                  median, down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

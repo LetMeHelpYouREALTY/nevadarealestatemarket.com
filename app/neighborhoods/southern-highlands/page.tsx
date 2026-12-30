@@ -122,23 +122,38 @@ export default function SouthernHighlandsPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$497,450</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $497,450
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">26</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">233</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
-                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  $476,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Southern Nevada median (LVR)
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89141, which includes Southern Highlands (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              ZIP 89141, which includes Southern Highlands (November 2026 closed
+              sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -227,7 +242,8 @@ export default function SouthernHighlandsPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Southern Highlands is served by Clark County School District (check zoning with CCSD):
+                  Southern Highlands is served by Clark County School District
+                  (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -423,7 +439,12 @@ export default function SouthernHighlandsPage() {
               </div>
 
               <p className="mt-8">
-                ZIP 89141, which includes Southern Highlands, closed 26 sales in November 2026 at a $497,450 median, with 233 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not Southern Highlands alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                ZIP 89141, which includes Southern Highlands, closed 26 sales in
+                November 2026 at a $497,450 median, with 233 homes listed for
+                sale (Rechat market data). These figures cover the full ZIP
+                code, not Southern Highlands alone. Southern Nevada: $476,000
+                single-family median, 7,753 homes without offers, nearly a
+                seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
@@ -438,7 +459,6 @@ export default function SouthernHighlandsPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -450,7 +470,11 @@ export default function SouthernHighlandsPage() {
                   What is the current median home price in Southern Highlands?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: ZIP 89141, which includes Southern Highlands, recorded 26 closed sales and a $497,450 median sale price, with 233 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: ZIP 89141, which includes Southern
+                  Highlands, recorded 26 closed sales and a $497,450 median sale
+                  price, with 233 homes listed for sale. Source: Rechat market
+                  data. Southern Nevada overall: $476,000 single-family median,
+                  down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

@@ -578,7 +578,6 @@ export default function NewConstructionPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -637,7 +636,10 @@ export default function NewConstructionPage() {
                   What builder incentives are currently available?
                 </h3>
                 <p className="text-slate-600">
-                  Builder incentives are not published in one place and change monthly by community. Request the current written incentive from each builder; Dr. Jan compares it with nearby resale prices.
+                  Builder incentives are not published in one place and change
+                  monthly by community. Request the current written incentive
+                  from each builder; Dr. Jan compares it with nearby resale
+                  prices.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

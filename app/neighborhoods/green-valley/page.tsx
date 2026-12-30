@@ -126,23 +126,38 @@ export default function GreenValleyPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$400,000</div>
-                <div className="text-slate-300 text-sm">Median sale price, Nov 2026</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $400,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Median sale price, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">27</div>
-                <div className="text-slate-300 text-sm">Closed sales, Nov 2026</div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">137</div>
-                <div className="text-slate-300 text-sm">Homes listed for sale</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
-                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  $476,000
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Southern Nevada median (LVR)
+                </div>
               </div>
             </div>
-            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89014, which covers much of Green Valley (November 2026 closed sales, Rechat)</p>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              ZIP 89014, which covers much of Green Valley (November 2026 closed
+              sales, Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -167,9 +182,9 @@ export default function GreenValleyPage() {
               <p>
                 What makes Green Valley unique is something that can't be
                 replicated: time. Over three decades, the community has matured
-                into a verdant oasis with towering trees and mature
-                landscaping. While newer communities offer shiny amenities,
-                Green Valley offers larger lots and mature trees.
+                into a verdant oasis with towering trees and mature landscaping.
+                While newer communities offer shiny amenities, Green Valley
+                offers larger lots and mature trees.
               </p>
               <p>
                 <strong>
@@ -177,12 +192,11 @@ export default function GreenValleyPage() {
                 </strong>{" "}
                 agents have been selling homes in Green Valley since the
                 beginning. Dr. Jan Duffy knows which streets offer the best
-                mountain views, which schools are assigned to each street (check zoning
-                with CCSD), and
-                which HOAs maintain their communities to the highest standards.
-                This institutional knowledge, combined with the resources and
-                reputation of BHHS, gives Green Valley buyers and sellers a
-                distinct advantage.
+                mountain views, which schools are assigned to each street (check
+                zoning with CCSD), and which HOAs maintain their communities to
+                the highest standards. This institutional knowledge, combined
+                with the resources and reputation of BHHS, gives Green Valley
+                buyers and sellers a distinct advantage.
               </p>
 
               {/* Community Highlights */}
@@ -200,10 +214,10 @@ export default function GreenValleyPage() {
                   <p className="text-slate-600">
                     Green Valley's 35+ years of growth have created tree-lined
                     streets and lush landscaping that newer communities simply
-                    can't match. The mature vegetation provides shade,
-                    privacy, and a sense of permanence. Many homes feature
-                    larger lots than you'll find in newer developments, with
-                    mature fruit trees and professional landscaping.
+                    can't match. The mature vegetation provides shade, privacy,
+                    and a sense of permanence. Many homes feature larger lots
+                    than you'll find in newer developments, with mature fruit
+                    trees and professional landscaping.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -384,7 +398,12 @@ export default function GreenValleyPage() {
               </div>
 
               <p className="mt-8">
-                ZIP 89014, which covers much of Green Valley, closed 27 sales in November 2026 at a $400,000 median, with 137 homes listed for sale (Rechat market data). These figures cover the full ZIP code, not Green Valley alone. Southern Nevada: $476,000 single-family median, 7,753 homes without offers, nearly a seven-month supply (Las Vegas REALTORS®).
+                ZIP 89014, which covers much of Green Valley, closed 27 sales in
+                November 2026 at a $400,000 median, with 137 homes listed for
+                sale (Rechat market data). These figures cover the full ZIP
+                code, not Green Valley alone. Southern Nevada: $476,000
+                single-family median, 7,753 homes without offers, nearly a
+                seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong>{" "}
@@ -399,7 +418,6 @@ export default function GreenValleyPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -411,7 +429,11 @@ export default function GreenValleyPage() {
                   What is the current median home price in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  November 2026 data: ZIP 89014, which covers much of Green Valley, recorded 27 closed sales and a $400,000 median sale price, with 137 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).
+                  November 2026 data: ZIP 89014, which covers much of Green
+                  Valley, recorded 27 closed sales and a $400,000 median sale
+                  price, with 137 homes listed for sale. Source: Rechat market
+                  data. Southern Nevada overall: $476,000 single-family median,
+                  down 2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -431,9 +453,9 @@ export default function GreenValleyPage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley, first built in 1988, has mature trees and
-                  larger lots than many newer communities. Schools are assigned
-                  by address, so check zoning with CCSD.
+                  Green Valley, first built in 1988, has mature trees and larger
+                  lots than many newer communities. Schools are assigned by
+                  address, so check zoning with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
