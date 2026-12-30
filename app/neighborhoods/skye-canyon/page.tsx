@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   title: "Berkshire Hathaway HomeServices Skye Canyon | Northwest Las Vegas",
   description:
-    "Find Skye Canyon homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this premier northwest community. Median price $550K. Call (702) 500-1955.",
+    "Find Skye Canyon homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this premier northwest community. Median $532,000 (Nov 2026). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Skye Canyon",
     "Skye Canyon homes for sale",
@@ -40,7 +40,7 @@ const faqSchema = {
       name: "What is the current median home price in Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Skye Canyon's median home price is $550,000, up 5.5% year-over-year. New construction ranges from $450,000 to $800,000, while resales offer additional options across all price points.",
+        text: "November 2026 data: ZIP 89166, which includes Skye Canyon, recorded 30 closed sales and a $532,000 median sale price, with 228 homes listed for sale. Source: Rechat market data. Southern Nevada overall: $476,000 single-family median, down 2.7% year over year (Las Vegas REALTORS®).",
       },
     },
     {
@@ -122,34 +122,42 @@ export default function SkyeCanyonPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Skye Canyon Real Estate Market | January 2026
+              Skye Canyon (ZIP 89166) Market Data | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $550,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  21 Days
+                  $532,000
                 </div>
                 <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
+                  Median sale price, Nov 2026
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">124</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">30</div>
+                <div className="text-slate-300 text-sm">
+                  Closed sales, Nov 2026
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold mb-1">228</div>
+                <div className="text-slate-300 text-sm">
+                  Homes listed for sale
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.5%
+                  $476,000
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">
+                  Southern Nevada median (LVR)
+                </div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              ZIP 89166, which includes Skye Canyon (November 2026 closed sales,
+              Rechat)
+            </p>
           </section>
 
           {/* Main Content */}
@@ -236,7 +244,8 @@ export default function SkyeCanyonPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon features newer schools built for the community, plus other northwest schools (check zoning with CCSD):
+                  Skye Canyon features newer schools built for the community,
+                  plus other northwest schools (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -411,14 +420,12 @@ export default function SkyeCanyonPage() {
               </div>
 
               <p className="mt-8">
-                The current Skye Canyon market shows{" "}
-                <strong>124 active listings</strong> with homes averaging just{" "}
-                <strong>21 days on market</strong>—among the fastest in the
-                valley. The median price of <strong>$550,000</strong> reflects
-                5.5% year-over-year appreciation, driven by continued demand
-                from relocating buyers seeking modern homes with exceptional
-                amenities. New construction from builders like Toll Brothers,
-                Lennar, and Woodside Homes ranges from $450,000 to $800,000.
+                ZIP 89166, which includes Skye Canyon, closed 30 sales in
+                November 2026 at a $532,000 median, with 228 homes listed for
+                sale (Rechat market data). These figures cover the full ZIP
+                code, not Skye Canyon alone. Southern Nevada: $476,000
+                single-family median, 7,753 homes without offers, nearly a
+                seven-month supply (Las Vegas REALTORS®).
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
@@ -432,7 +439,6 @@ export default function SkyeCanyonPage() {
             </div>
           </section>
 
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -444,10 +450,11 @@ export default function SkyeCanyonPage() {
                   What is the current median home price in Skye Canyon?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Skye Canyon's median home price is
-                  $550,000, up 5.5% year-over-year. New construction ranges from
-                  $450,000 to $800,000, while resales offer additional options
-                  across all price points.
+                  November 2026 data: ZIP 89166, which includes Skye Canyon,
+                  recorded 30 closed sales and a $532,000 median sale price,
+                  with 228 homes listed for sale. Source: Rechat market data.
+                  Southern Nevada overall: $476,000 single-family median, down
+                  2.7% year over year (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -511,7 +518,7 @@ export default function SkyeCanyonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 30, 2026
         </div>
       </main>
       <Footer />

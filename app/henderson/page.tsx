@@ -28,7 +28,7 @@ const faqs = [
   {
     question: "What is the median home price in Henderson, NV?",
     answer:
-      "As of January 2026, the Henderson median home price is approximately $485,000, up 5.1% year-over-year. Luxury corridors like Lake Las Vegas and MacDonald Ranch trade higher.",
+      "November 2026: the City of Henderson's median sale price was $472,375, down 6.5% from November 2025, with 238 sales (Rechat market data). Lake Las Vegas and MacDonald Ranch trade above the city median.",
   },
   {
     question: "What are the best Henderson communities to buy in?",

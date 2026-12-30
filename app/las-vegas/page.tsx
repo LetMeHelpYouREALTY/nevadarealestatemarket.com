@@ -28,7 +28,7 @@ const faqs = [
   {
     question: "What is the Las Vegas median home price in 2026?",
     answer:
-      "The Las Vegas Valley median home price is approximately $450,000 as of January 2026, with 28 average days on market and 2.1 months of inventory.",
+      "Las Vegas REALTORS® reported a $476,000 Southern Nevada single-family median for November 2026, down 2.7% year over year, with nearly a seven-month supply and 7,753 homes listed without offers.",
   },
   {
     question:
