@@ -9,13 +9,13 @@ import {
 } from "lucide-react";
 import { AgentPhoto } from "@/components/sections/AgentPhoto";
 import { HeadingPhoto } from "@/components/sections/SectionImage";
-import { agentInfo, agentStats } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 
 const features = [
   {
     icon: Shield,
     title: "Trusted Expertise",
-    description: `Serving Las Vegas and Henderson since ${agentStats.servingSince} with proven results.`,
+    description: "Serving Las Vegas and Henderson with proven results.",
   },
   {
     icon: TrendingUp,

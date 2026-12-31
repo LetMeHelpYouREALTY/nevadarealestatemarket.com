@@ -51,7 +51,7 @@ const personSchema = {
   jobTitle: "REALTOR®",
   image: `${siteConfig.url}${agentInfo.image}`,
   description:
-    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin since 2013.",
+    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin.",
   telephone: "+17025001955",
   email: agentInfo.email,
   url: `${siteConfig.url}/about`,
@@ -147,7 +147,7 @@ export default function AboutPage() {
         hero={getHeroImageByKey("about")}
         badge="Berkshire Hathaway HomeServices Nevada Properties"
         title="Meet Dr. Jan Duffy"
-        subtitle="Nevada real estate market guidance since 2013 — buyer, seller, luxury, and California relocation representation across the Las Vegas Valley."
+        subtitle="Nevada real estate market guidance — buyer, seller, luxury, and California relocation representation across the Las Vegas Valley."
         className="pt-24"
       />
       <main className="pb-16">
@@ -258,14 +258,6 @@ export default function AboutPage() {
 
                 {/* Stats Grid */}
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
-                    <div className="text-3xl font-bold text-blue-600 mb-1">
-                      Since 2013
-                    </div>
-                    <div className="text-sm text-slate-600">
-                      Serving Las Vegas
-                    </div>
-                  </div>
                   <div className="bg-blue-50 rounded-lg p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
                       $127M+

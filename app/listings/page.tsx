@@ -282,7 +282,7 @@ export default function ListingsPage() {
               resort-style living of Summerlin to the amenity-rich communities
               of Henderson. Understanding these differences is crucial to
               finding a home that fits your needs. As a Berkshire Hathaway
-              HomeServices agent serving Las Vegas since 2013, Dr. Jan Duffy
+              HomeServices agent serving Las Vegas, Dr. Jan Duffy
               provides expert guidance on which neighborhoods match your
               priorities—whether that's schools, commute times, amenities, or
               investment potential.
@@ -338,7 +338,7 @@ export default function ListingsPage() {
               home and losing out. Dr. Jan Duffy brings the resources of
               Berkshire Hathaway HomeServices—the most trusted name in real
               estate— combined with deep local market knowledge from serving Las
-              Vegas since 2013.
+              Vegas.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">

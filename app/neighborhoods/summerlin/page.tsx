@@ -419,7 +419,7 @@ export default function SummerlinPage() {
                 Working with a <strong>Berkshire Hathaway HomeServices</strong>{" "}
                 agent gives you access to listings before they hit the market,
                 expert negotiation skills, and the backing of a globally trusted
-                brand. Dr. Jan Duffy has been serving Summerlin since 2013,
+                brand. Dr. Jan Duffy has been serving Summerlin,
                 which means you'll have insights that online searches simply
                 can't provide—from which streets have the best mountain views to
                 which builders offer the best construction quality.
@@ -432,7 +432,7 @@ export default function SummerlinPage() {
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Summerlin isn't just a neighborhood—it's a lifestyle. I've been
-                serving this area since 2013, and I can tell you which villages
+                serving this area for years, and I can tell you which villages
                 sit closest to Downtown Summerlin, Red Rock Canyon, and the
                 trail network. That local knowledge is what sets Berkshire
                 Hathaway HomeServices apart."

@@ -125,7 +125,7 @@ export default function ContactPage() {
                 property, or exploring investment opportunities, I'm here to
                 provide expert guidance backed by the trusted{" "}
                 <strong>Berkshire Hathaway HomeServices</strong> brand. Serving
-                Las Vegas since 2013 with $127M+ in Dr. Duffy Group career sales.
+                Las Vegas with $127M+ in Dr. Duffy Group career sales.
               </p>
 
               {/* NAP Information */}
@@ -243,8 +243,7 @@ export default function ContactPage() {
                     <Star className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
                     <p className="text-slate-300 text-sm">
                       <strong className="text-white">Proven Results:</strong>{" "}
-                      $127M+ in closed transactions serving Las Vegas since
-                      2013.
+                      $127M+ in closed transactions serving Las Vegas.
                     </p>
                   </div>
                   <div className="flex items-start">

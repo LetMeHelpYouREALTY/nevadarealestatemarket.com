@@ -186,7 +186,7 @@ export default function BuyersPage() {
                     "Contract and disclosure review",
                     "Inspection coordination and repair negotiation",
                     "Lender and service provider referrals",
-                    "Local market expertise since 2013",
+                    "Local market expertise",
                   ].map((item) => (
                     <li key={item} className="flex items-center">
                       <CheckCircle className="h-5 w-5 text-green-400 mr-2 flex-shrink-0" />
@@ -206,7 +206,7 @@ export default function BuyersPage() {
                   table and beyond.
                 </p>
                 <div className="text-sm text-slate-500">
-                  Serving Las Vegas since 2013 | $127M+ in transactions
+                  Serving Las Vegas | $127M+ in transactions
                 </div>
               </div>
             </div>
@@ -407,7 +407,7 @@ export default function BuyersPage() {
                   Local Expertise
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has served Las Vegas since 2013 with $127M+ in
+                  Dr. Jan has served Las Vegas with $127M+ in
                   transactions
                 </p>
               </div>
@@ -438,7 +438,6 @@ export default function BuyersPage() {
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, BHHS Nevada Properties | Serving Las Vegas
-                Since 2013
               </cite>
             </div>
           </section>

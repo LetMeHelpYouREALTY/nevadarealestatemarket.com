@@ -67,7 +67,7 @@ const sellingBenefits = [
     icon: BarChart,
     title: "Expert Pricing Strategy",
     description:
-      "Dr. Jan has been serving Las Vegas since 2013, which means accurate pricing that attracts buyers without leaving money on the table. Overpriced homes sit and lose value; well-priced homes generate competition and sell for more.",
+      "Dr. Jan has been serving Las Vegas for years, which means accurate pricing that attracts buyers without leaving money on the table. Overpriced homes sit and lose value; well-priced homes generate competition and sell for more.",
   },
   {
     icon: DollarSign,
@@ -158,7 +158,7 @@ export default function SellersPage() {
               When you list with{" "}
               <strong>Berkshire Hathaway HomeServices</strong>, you get
               world-class marketing, expert pricing, and a name that buyers
-              trust. Dr. Jan Duffy has been serving Las Vegas since 2013—helping
+              trust. Dr. Jan Duffy has been serving Las Vegas—helping
               sellers achieve top-dollar results with proven marketing
               strategies and skilled negotiation.
             </p>
@@ -395,8 +395,8 @@ export default function SellersPage() {
                 </h2>
                 <p className="text-blue-100 mb-6">
                   Get a free, no-obligation home valuation from Dr. Jan Duffy.
-                  Using current MLS data and expertise serving Las Vegas since
-                  2013, you'll know exactly what your home could sell for in
+                  Using current MLS data and expertise serving Las Vegas,
+                  you'll know exactly what your home could sell for in
                   today's market. No algorithms—just real analysis from a local
                   expert.
                 </p>

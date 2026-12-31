@@ -200,7 +200,7 @@ export const valuePropositions = {
   trust:
     "Berkshire Hathaway HomeServices is the only real estate brand backed by Warren Buffett's Berkshire Hathaway Inc. This means unmatched financial stability, ethical standards, and a global referral network of 50,000+ agents.",
   expertise:
-    "Serving Henderson luxury real estate since 2013 with $127M+ in Dr. Duffy Group career sales, Dr. Jan Duffy combines deep local market knowledge with the resources of a global brand.",
+    "Serving Henderson luxury real estate with $127M+ in Dr. Duffy Group career sales, Dr. Jan Duffy combines deep local market knowledge with the resources of a global brand.",
 };
 
 // Neighborhoods served
@@ -401,7 +401,7 @@ export const commonFAQs = {
     {
       question: "What is Dr. Jan Duffy's experience in Henderson real estate?",
       answer:
-        "Dr. Jan Duffy has served Henderson since 2013, with $127M+ in Dr. Duffy Group career sales and 500+ team sales. Her expertise spans luxury estates, custom builds, and premier Henderson communities.",
+        "Dr. Jan Duffy has served Henderson, with $127M+ in Dr. Duffy Group career sales and 500+ team sales. Her expertise spans luxury estates, custom builds, and premier Henderson communities.",
     },
   ],
   buying: [
@@ -426,7 +426,7 @@ export const commonFAQs = {
     {
       question: "What is my Henderson home worth in today's market?",
       answer:
-        "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current MLS data and her expertise serving Henderson since 2013.",
+        "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current MLS data and her expertise serving Henderson.",
     },
     {
       question: "How long will it take to sell my Henderson home?",

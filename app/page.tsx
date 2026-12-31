@@ -129,7 +129,7 @@ export default function Home() {
                 {
                   icon: TrendingUp,
                   title: "$127M+ Sold",
-                  desc: "Proven results across Henderson, Summerlin, and Las Vegas since 2013",
+                  desc: "Proven results across Henderson, Summerlin, and Las Vegas",
                 },
                 {
                   icon: HomeIcon,

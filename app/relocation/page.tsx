@@ -221,7 +221,6 @@ export default function RelocationPage() {
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, BHHS Nevada Properties | Serving Las Vegas
-                Since 2013
               </cite>
             </div>
           </section>

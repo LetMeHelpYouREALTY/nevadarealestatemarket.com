@@ -155,7 +155,7 @@ const specializedServices = [
     title: "Home Valuation Services",
     slug: "home-valuation",
     description:
-      "Free, no-obligation home valuations using current MLS data, recent comparable sales, and deep local market knowledge from serving Las Vegas since 2013.",
+      "Free, no-obligation home valuations using current MLS data, recent comparable sales, and deep local market knowledge from serving Las Vegas.",
     highlights: [
       "Accurate pricing",
       "No obligation",
@@ -247,7 +247,7 @@ export default function ServicesPage() {
             <div className="flex flex-wrap justify-center gap-6 text-sm">
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>Serving Las Vegas Since 2013</span>
+                <span>Serving Las Vegas</span>
               </div>
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
@@ -451,12 +451,6 @@ export default function ServicesPage() {
                   50,000+
                 </div>
                 <div className="text-slate-300 text-sm">Agents Worldwide</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">
-                  Since 2013
-                </div>
-                <div className="text-slate-300 text-sm">Serving Las Vegas</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">
